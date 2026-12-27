@@ -1,0 +1,17 @@
+.DS_Store
+dist/
+*.poster
+*.dmg
+*.zip
+.env*
+*.bundle
+*.exe
+output/
+*.log
+
+Desktop/node_modules/
+Desktop/.cache/
+Desktop/public/models/
+Desktop/build/
+Desktop/studio-check-*/
+Desktop/studio-profile-*/

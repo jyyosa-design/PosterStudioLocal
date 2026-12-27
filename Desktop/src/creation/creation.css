@@ -1,0 +1,88 @@
+.creation-import {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.creation-import p,
+.creation-drop small,
+.creation-settings small {
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--muted, #78797e);
+  margin: 0;
+}
+.creation-import .creation-drop {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  height: auto;
+  border: 1px dashed #898b9366;
+  border-radius: 12px;
+  padding: 20px;
+  white-space: normal;
+  background: #8881;
+}
+.creation-drop img {
+  max-height: 40vh;
+  max-width: 100%;
+  object-fit: contain;
+}
+.creation-settings {
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: #8588940e;
+  border: 1px solid #85889429;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.creation-settings summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.creation-settings label,
+.creation-settings small {
+  display: block;
+  margin-top: 8px;
+}
+.creation-settings select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin-top: 4px;
+  height: 32px;
+}
+.creation-settings button {
+  width: 100%;
+  margin-top: 8px;
+}
+.creation-rows {
+  max-height: 29vh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.creation-rows div {
+  padding: 7px 0;
+  border-bottom: 1px solid #8882;
+}
+.creation-followup {
+  display: grid;
+  gap: 8px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.creation-followup textarea {
+  min-height: 84px;
+  padding: 10px;
+  border: 1px solid #8885;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  resize: vertical;
+}

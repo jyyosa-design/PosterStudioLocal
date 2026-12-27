@@ -1,0 +1,271 @@
+dialog.repaint[open] {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  display: flex;
+  flex-flow: column;
+  width: min(1460px, 96vw);
+  height: min(955px, 94dvh);
+  max-width: 98vw;
+  max-height: 98dvh;
+  background: #202226;
+  color: #f6f7fa;
+  border: 1px solid #47494e;
+  border-radius: 16px;
+  overflow: hidden;
+  font-size: 13px;
+  box-shadow: 0 14px 76px #0005;
+  color-scheme: dark;
+}
+dialog.repaint::backdrop {
+  background: #0b0d12af;
+  backdrop-filter: blur(5px);
+}
+.repaint header,
+.rp-tools,
+.repaint footer,
+.repaint label,
+.rp-connect,
+.repaint button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.repaint header {
+  padding: 10px 18px;
+  border-bottom: 1px solid #373a42;
+  font-size: 16px;
+}
+.repaint header > svg {
+  color: #ff6942;
+}
+.repaint header span {
+  color: #bec1ca;
+  font-size: 12px;
+  margin: 0 auto 0 9px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+.repaint header strong,
+.repaint button {
+  white-space: nowrap;
+}
+.rp-main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+}
+.rp-work {
+  min-height: 0;
+  min-width: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+.rp-tools,
+.repaint footer {
+  padding: 10px 14px;
+  overflow: auto;
+  gap: 5px;
+}
+.rp-tools i {
+  height: 20px;
+  width: 1px;
+  background: #42454b;
+  margin: 0 5px;
+}
+.repaint button,
+.repaint select,
+.repaint textarea,
+.repaint input[type='password'] {
+  background: #2e3036;
+  color: #f1f2f5;
+  border: 1px solid #44474f;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font: inherit;
+  margin: 0;
+  line-height: 1.4;
+  min-height: 32px;
+  box-sizing: border-box;
+}
+.repaint button {
+  cursor: pointer;
+  justify-content: center;
+  font-size: 12px;
+}
+.repaint button:hover:enabled {
+  background: #43454c;
+}
+.repaint button:disabled {
+  opacity: 0.43;
+  cursor: not-allowed;
+}
+.repaint button[aria-pressed='true'] {
+  color: #ff997a;
+  border-color: #f4774e;
+  background: #452d29;
+}
+.repaint .rp-primary {
+  color: white;
+  background: #dd4b23;
+  border-color: #f96e48;
+  font-weight: 600;
+  font-size: 14px;
+}
+.repaint .rp-primary:hover:enabled {
+  background: #f75c30;
+}
+.rp-viewport {
+  background: #101114;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.rp-holder {
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+.rp-image {
+  position: relative;
+  background: repeating-conic-gradient(#222 0 25%, #2d2d2d 0 50%) 0/16px 16px;
+}
+.rp-image canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.repaint footer {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.repaint label input[type='range'] {
+  flex: 1;
+  width: 120px;
+  max-width: 230px;
+  accent-color: #ff6942;
+}
+.repaint footer label {
+  flex: auto;
+}
+.rp-main aside {
+  padding: 18px;
+  display: flex;
+  flex-flow: column;
+  gap: 12px;
+  min-height: 0;
+  overflow: auto;
+  border-left: 1px solid #393b40;
+  background: #25272c;
+}
+.rp-main aside > * {
+  flex: none;
+}
+.rp-main aside strong {
+  font-size: 14px;
+}
+.rp-main aside hr {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid #3c3f46;
+}
+.rp-main aside small,
+.rp-main figcaption,
+.rp-work small {
+  color: #b9bdc6;
+  line-height: 1.65;
+  font-size: 12px;
+}
+.rp-main aside [role='alert'] {
+  color: #ffab87;
+}
+.rp-main aside input[type='password'] {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+}
+.rp-pair {
+  display: flex;
+  gap: 10px;
+}
+.rp-pair figure {
+  margin: 0;
+  flex: 1;
+  text-align: center;
+  min-width: 0;
+}
+.rp-pair canvas {
+  width: 100%;
+  border-radius: 6px;
+  background: #17191c;
+}
+.repaint label.rp-prompt {
+  flex-flow: column;
+  align-items: stretch;
+}
+.repaint textarea {
+  resize: vertical;
+  background: #191b1f;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 80px;
+}
+@media (max-width: 1080px) {
+  .rp-tools button span {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .rp-main {
+    grid-template-columns: 100%;
+    grid-template-rows: 53% 47%;
+  }
+  .rp-main aside {
+    border-top: 1px solid #444;
+    padding: 12px;
+  }
+  .rp-tools,
+  .repaint footer {
+    padding: 6px;
+  }
+  .rp-tools button {
+    padding: 7px;
+  }
+  .rp-pair {
+    max-width: 210px;
+  }
+  .repaint footer label input[type='range'] {
+    width: 60px;
+  }
+  .repaint header {
+    padding: 6px 10px;
+  }
+}
+.repaint footer select {
+  width: auto;
+}
+.repaint footer label input[type='range'] {
+  min-width: 55px;
+}
+.rp-image {
+  overflow: hidden;
+}
+.rp-ring {
+  position: absolute;
+  display: none;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  aspect-ratio: 1;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 1px #1119,
+    inset 0 0 0 1px #1119;
+}

@@ -1,0 +1,453 @@
+.raw-library {
+  padding: 40px 0 100px;
+  color: var(--text);
+  font-size: 14px;
+}
+.raw-library :is(button, select, input) {
+  font-size: 13px;
+  font-family: inherit;
+  color: inherit;
+}
+.raw-library button,
+.rl-tools label,
+.rl-tools nav,
+.rl-tools nav span,
+.rl-actions,
+.rl-head,
+.rl-tools,
+.rl-info,
+.rl-selection,
+.rl-opts,
+.rl-empty > div,
+.rl-art em {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.raw-library button {
+  justify-content: center;
+  white-space: nowrap;
+  border-radius: 7px;
+}
+.raw-library button:enabled:hover,
+.raw-library select:hover {
+  background: var(--hover);
+}
+.raw-library button.primary {
+  color: var(--on-ink);
+  background: var(--ink);
+  padding: 11px 18px;
+}
+.raw-library button.primary:enabled:hover {
+  background: var(--spot);
+  color: #111;
+}
+.raw-library button:disabled {
+  opacity: 0.55;
+}
+.rl-head,
+.rl-tools,
+.rl-selection,
+.rl-info,
+.rl-empty > div {
+  flex-wrap: wrap;
+}
+.rl-head {
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+.rl-head h1 {
+  font-size: 28px;
+  letter-spacing: -0.6px;
+  margin: 0;
+  font-weight: 700;
+}
+.rl-actions {
+  position: relative;
+}
+.rl-actions > button:not(.primary),
+.rl-empty > div > button:not(.primary) {
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+}
+.rl-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  width: 230px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 8px 30px #0002;
+  padding: 7px;
+  z-index: 5;
+}
+.rl-menu button {
+  justify-content: start;
+  width: 100%;
+  padding: 11px;
+}
+.rl-menu small {
+  display: block;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding: 10px;
+}
+.rl-tools {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.rl-tools nav {
+  flex-wrap: wrap;
+  margin-right: auto;
+  color: var(--muted);
+}
+.rl-tools nav button {
+  font-size: 15px;
+  padding: 5px 3px;
+  max-width: 230px;
+  white-space: normal;
+  word-break: break-word;
+}
+.rl-tools nav span:last-child button,
+.rl-tools nav > button:only-child {
+  color: var(--text);
+  font-weight: 650;
+}
+.rl-tools label,
+.rl-tools select,
+.rl-selection select {
+  background: var(--soft);
+  padding: 9px 10px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  max-width: 230px;
+}
+.rl-tools input {
+  background: none;
+  outline: none;
+  border: 0;
+  width: 156px;
+}
+.rl-tools label:focus-within {
+  border-color: var(--spot);
+}
+.rl-info {
+  margin: 17px 0;
+  font-size: 13px;
+  color: var(--muted);
+  min-height: 26px;
+}
+.rl-info button {
+  padding: 4px 8px;
+  color: var(--text);
+}
+.rl-info .rl-continue {
+  margin-left: auto;
+  color: var(--accent);
+}
+.rl-selection {
+  position: sticky;
+  top: 5px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin: 0 0 14px;
+  padding: 10px;
+  box-shadow: 0 4px 14px #0001;
+  z-index: 3;
+}
+.rl-selection button,
+.rl-selection strong {
+  padding: 7px;
+}
+.rl-selection button:last-child {
+  margin-left: auto;
+}
+.rl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(205px, 100%), 1fr));
+  gap: 20px;
+}
+.rl-grid article {
+  position: relative;
+  min-width: 0;
+  border-radius: 12px;
+}
+.rl-grid article:hover {
+  background: var(--soft);
+}
+.rl-grid button.rl-tile {
+  display: block;
+  text-align: left;
+  width: 100%;
+  overflow: hidden;
+  padding: 5px 5px 10px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+}
+.rl-grid button.rl-tile:hover {
+  background: transparent;
+}
+.rl-grid .selected button.rl-tile,
+.raw-library .drop-target {
+  border-color: var(--spot);
+  background: color-mix(in srgb, var(--spot) 6%, var(--paper));
+}
+.raw-library .drop-target {
+  outline: 2px solid var(--spot);
+}
+.rl-art {
+  aspect-ratio: 1.32;
+  background: var(--soft);
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  border-radius: 7px;
+  overflow: hidden;
+  position: relative;
+}
+.rl-art > img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #1b1d20;
+}
+.rl-art em {
+  position: absolute;
+  bottom: 9px;
+  right: 9px;
+  font-size: 10px;
+  font-style: normal;
+  color: #fff;
+  background: #111a;
+  padding: 3px 7px;
+  gap: 4px;
+  border-radius: 4px;
+}
+.rl-tile b,
+.rl-tile small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 5px;
+}
+.rl-tile b {
+  font-size: 14px;
+  margin: 12px 0 4px;
+  font-weight: 600;
+}
+.rl-tile b i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+.rl-tile small {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  color: var(--muted);
+  min-height: 18px;
+}
+.rl-tile small svg {
+  color: var(--accent);
+}
+.rl-folder-icon {
+  width: 55%;
+  aspect-ratio: 1.44;
+  border-radius: 7px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(155deg, #ffcc91, #ff965e);
+  box-shadow: 0 5px 12px #a842151f;
+  isolation: isolate;
+  color: #fff;
+}
+.rl-folder-icon:before {
+  position: absolute;
+  content: '';
+  height: 32%;
+  width: 48%;
+  top: -12%;
+  left: 0;
+  background: #ffb175;
+  border-radius: 6px 8px 0 0;
+  z-index: -1;
+}
+.rl-folder-icon img {
+  width: 86%;
+  height: 84%;
+  position: absolute;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px #fff8;
+}
+.rl-opts,
+.rl-mark {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  opacity: 0;
+  gap: 4px;
+}
+.rl-opts button,
+.rl-mark {
+  width: 26px;
+  height: 26px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.rl-mark {
+  left: 14px;
+  right: auto;
+  width: 19px;
+  height: 19px;
+  border-radius: 4px !important;
+}
+.selected .rl-mark {
+  background: var(--spot);
+  color: white;
+  opacity: 1;
+}
+.rl-grid article:is(:hover, :focus-within) :is(.rl-opts, .rl-mark) {
+  opacity: 1;
+}
+.rl-empty {
+  border-radius: 16px;
+  padding: 76px 20px;
+  text-align: center;
+  background: var(--soft);
+}
+.rl-empty h2 {
+  font-size: 20px;
+  margin: 14px 0 7px;
+}
+.rl-empty p {
+  color: var(--muted);
+  margin: 0 0 22px;
+}
+.rl-empty > div {
+  justify-content: center;
+}
+.raw-library .raw-message {
+  margin: 12px 0;
+}
+@media (max-width: 760px) {
+  .rl-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .rl-tools nav,
+  .rl-tools label {
+    width: 100%;
+  }
+  .rl-head h1 {
+    font-size: 23px;
+  }
+  .raw-library {
+    padding-top: 22px;
+  }
+  .rl-opts,
+  .rl-mark {
+    opacity: 1;
+  }
+  .rl-head {
+    gap: 12px;
+  }
+  .rl-tools select {
+    padding: 7px 4px;
+    font-size: 12px;
+  }
+  .rl-actions {
+    flex-wrap: wrap;
+  }
+  .rl-selection {
+    max-height: 35vh;
+    overflow: auto;
+  }
+}
+.raw-library button:not(.primary, .rl-mark, .rl-opts button) {
+  background: transparent;
+  border-color: transparent;
+}
+.raw-library .rl-actions > button:not(.primary),
+.raw-library .rl-empty > div > button:not(.primary) {
+  border-color: var(--line);
+  background: var(--panel);
+}
+.raw-library .rl-opts button,
+.raw-library .rl-mark {
+  padding: 0;
+  color: var(--text);
+}
+.raw-library .selected .rl-mark {
+  color: white;
+}
+.rl-tools select,
+.rl-selection select {
+  width: auto;
+  min-height: 36px;
+}
+.rl-tools label {
+  padding: 0 11px;
+  max-width: unset;
+  height: 36px;
+}
+.rl-tools label input {
+  padding: 0;
+}
+.rl-selection {
+  position: fixed;
+  left: 50%;
+  top: auto;
+  bottom: 18px;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 95vw;
+  margin: 0;
+  box-shadow: 0 6px 22px #0002;
+}
+.rl-menu button {
+  padding: 9px 10px;
+}
+.rl-tile svg {
+  flex: none;
+}
+.rl-folder-icon:before {
+  height: 14%;
+  top: -11%;
+  background: #ffcc91;
+}
+.raw-library .rl-grid article.selected .rl-tile {
+  border-color: var(--spot);
+  background: color-mix(in srgb, var(--spot) 6%, var(--paper));
+}
+.raw-library button:not(.primary, .rl-mark):enabled:hover {
+  background: var(--hover);
+}
+@media (max-width: 760px) {
+  .rl-tools label input {
+    width: 100%;
+  }
+  .rl-tools select {
+    flex: 1;
+  }
+  .raw-library {
+    padding-bottom: 210px;
+  }
+  .rl-selection {
+    gap: 3px;
+  }
+  .rl-mark,
+  .rl-opts {
+    top: 10px;
+    right: 10px;
+  }
+  .rl-mark {
+    left: 10px;
+  }
+}

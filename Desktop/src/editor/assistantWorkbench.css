@@ -1,0 +1,375 @@
+.editor .editor-body .assistant-panel.m3 {
+  --soft: color-mix(in srgb, var(--text) 5%, var(--panel));
+  --tint: color-mix(in srgb, var(--accent) 10%, var(--panel));
+  container-type: inline-size;
+  font-size: 13px;
+}
+.m3 header {
+  padding: 14px 14px 7px 16px;
+}
+.m3 .assistant-connection {
+  border-bottom: 1px solid var(--line);
+  padding: 0 16px 12px;
+  justify-content: space-between;
+  gap: 6px;
+}
+.editor .m3 .m3-client,
+.m3 .m3-board,
+.m3 .m3-sub,
+.m3 .m3-results,
+.m3 .m3-controls,
+.m3 .m3-focus,
+.m3 .m3-shortcuts,
+.m3-shared,
+.m3-attachments {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.editor .m3 .m3-client {
+  overflow: hidden;
+  font-size: 12px;
+  background: none;
+  border: none;
+  padding: 3px 0;
+  color: var(--muted);
+}
+.m3-client span,
+.m3-focus span,
+.m3-cards b {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.m3-client i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--muted);
+  flex: none;
+}
+.m3-client i.online {
+  background: #13ae7f;
+}
+.m3 .assistant-connection .m3-board {
+  font-size: 12px;
+  flex: none;
+}
+.m3 .assistant-stream {
+  padding: 16px;
+  scrollbar-width: thin;
+}
+.m3 .m3-card,
+.m3 .m3-empty {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.m3 .m3-card {
+  font-size: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+}
+.m3 .m3-card p,
+.m3 .m3-sub,
+.m3 .m3-results small,
+.m3-shared,
+.m3-confirm {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 400;
+}
+.m3 .m3-grant {
+  background: var(--tint);
+}
+.m3 .m3-empty {
+  margin-top: clamp(12px, 10vh, 95px);
+  justify-items: start;
+  gap: 12px;
+}
+.m3 .m3-empty svg,
+.m3 .m3-warning {
+  color: var(--accent);
+}
+.m3 .m3-empty h3 {
+  font-size: 17px;
+}
+.editor .m3 .m3-empty button {
+  border: none;
+  border-radius: 12px;
+  background: var(--soft);
+  white-space: normal;
+  text-align: left;
+  line-height: 1.65;
+  padding: 12px;
+  color: var(--muted);
+}
+.m3 .m3-results {
+  justify-content: space-between;
+  font-size: 14px;
+}
+.editor .m3 .m3-cards {
+  display: flex;
+  overflow: auto;
+  scrollbar-width: thin;
+  gap: 8px;
+  padding: 3px;
+  flex-wrap: nowrap;
+}
+.editor .m3 .m3-cards button {
+  min-width: 78px;
+  min-height: 0;
+  flex: 1;
+  display: grid;
+  gap: 6px;
+  grid-template-columns: minmax(0, 1fr);
+  background: none;
+  padding: 0;
+  border: none;
+  font-size: 12px;
+  color: var(--muted);
+}
+.editor .m3 .m3-cards button span {
+  width: 100%;
+  height: clamp(76px, 24cqw, 100px);
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--soft);
+}
+.editor .m3 .m3-cards button:only-child span {
+  height: clamp(96px, 48cqw, 190px);
+}
+.m3 .m3-cards img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.editor .m3 .m3-cards button[aria-pressed='true'] {
+  background: transparent;
+  color: var(--accent);
+}
+.m3 .m3-cards button[aria-pressed='true'] span {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.m3 .assistant-bubble {
+  max-width: 91%;
+  margin-left: auto;
+  padding: 10px 14px;
+  background: var(--soft);
+  border-radius: 15px 15px 3px 15px;
+}
+.m3 .assistant-bottom {
+  gap: 8px;
+  padding: 10px 14px 14px;
+  flex: none;
+  max-height: 64%;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.m3 .assistant-bottom:has(.m3-shortcuts) {
+  border: 0;
+}
+.editor .m3 .assistant-bottom :is(.m3-shortcuts, .m3-controls, .m3-focus, .m3-attachments) button {
+  border: 0;
+  box-shadow: none;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  font-weight: 500;
+  padding: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.m3 .m3-shortcuts {
+  gap: 2px;
+  flex-wrap: wrap;
+}
+.editor .m3 .assistant-bottom .m3-shortcuts button:first-child,
+.editor .m3 .assistant-bottom .m3-shortcuts button[aria-pressed='true'] {
+  background: var(--tint);
+  color: var(--accent);
+  border-radius: 8px;
+}
+.editor .m3 .assistant-bottom :is(.m3-shortcuts, .m3-controls, .m3-focus, .m3-attachments) button:hover {
+  color: var(--accent);
+}
+.m3 .assistant-composer {
+  min-width: 0;
+  border-radius: 15px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+}
+.m3 .m3-focus {
+  justify-self: start;
+  max-width: 100%;
+  background: var(--soft);
+  border-radius: 7px;
+  gap: 0;
+}
+.editor .m3 .assistant-bottom .m3-focus button:first-child {
+  min-width: 0;
+  flex: 1;
+  font-weight: 500;
+  color: var(--text);
+}
+.m3 .m3-focus svg {
+  flex: none;
+}
+.m3 .m3-controls {
+  flex-wrap: wrap;
+}
+.editor .m3 .assistant-bottom .m3-controls button.m3-send {
+  background: var(--text);
+  color: var(--panel);
+  margin-left: auto;
+  width: 34px;
+  height: 34px;
+  justify-content: center;
+  border-radius: 50%;
+}
+.editor .m3 .assistant-bottom .m3-controls button.m3-send:disabled {
+  background: var(--soft);
+  color: var(--muted);
+}
+.m3 .m3-local {
+  margin-left: auto;
+}
+.m3 .m3-experience {
+  order: 5;
+  flex-basis: 100%;
+}
+.m3 .m3-attachments {
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.m3-attachments img,
+.m3-shared img {
+  height: 36px;
+  width: 36px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.m3-confirm .assistant-actions {
+  margin-top: 8px;
+}
+.editor .m3 button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+@container (width < 320px) {
+  .editor .m3 .assistant-bottom .m3-shortcuts button {
+    font-size: 11px;
+    padding: 5px 4px;
+    gap: 3px;
+  }
+  .m3 .assistant-bottom {
+    padding: 9px;
+  }
+}
+@media (max-height: 710px), (max-width: 940px) {
+  .editor .editor-body .m3 .assistant-composer textarea {
+    min-height: 42px;
+    height: 48px;
+  }
+  .m3 .assistant-stream,
+  .m3 .assistant-bottom {
+    padding: 8px 12px;
+  }
+  .m3 .m3-empty {
+    margin-top: 4px;
+  }
+  .m3 header {
+    padding: 6px 12px 3px;
+  }
+  .m3 .assistant-connection {
+    padding: 0 12px 6px;
+  }
+  .m3 .assistant-bottom {
+    max-height: 56%;
+    gap: 4px;
+  }
+  .m3 .assistant-composer {
+    gap: 4px;
+    padding: 6px;
+  }
+}
+
+.m3 .m5-history {
+  max-height: 17rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.m3 .m5-native :is(input,textarea,select), .m3 .m5-selector select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 7px;
+  margin: 5px 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--text);
+}
+
+.m3 .m5-transcript p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+.m3 .m5-reply {
+  margin: 12px 0 22px;
+  user-select: text;
+}
+.m3 .m5-thread {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.m3 .m5-reply, .m3 .m5-reply pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+.m3 .m5-reply code { background: var(--hover); border-radius: 4px; padding: 0 3px; }
+.m3 .m51-policy, .m3 .m51-progress {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 4px 0 8px;
+}
+.m3 .m51-policy select {
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 4px;
+  max-width: 100%;
+}
+.m3 .m51-policy small { flex-basis: 100%; }
+.m3 .m51-progress button { margin-left: auto; }
+.m3 .assistant-bottom textarea.m51-draft {
+  width: 100%;
+  min-height: 54px;
+  height: 70px;
+  resize: vertical;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--text);
+  background: var(--panel);
+  padding: 10px;
+}

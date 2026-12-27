@@ -1,0 +1,143 @@
+/* Interface themes never target poster SVG descendants, images, canvas pixels,
+   palette swatches, or saved design data. The original dark theme stays intact. */
+.workspace-actions{display:flex;align-items:center;gap:24px}
+.theme-toggle{font-size:11px;flex-shrink:0}
+.auth-form{position:relative}
+.auth-theme{position:absolute;top:26px;right:28px}
+:root[data-theme=light]{
+ color-scheme:light;color:#24332c;background:#f4f6f2;
+ --text:#24332c;--panel:#fff;--border:#d5ded5;--muted:#637168;
+ --light-bg:#f4f6f2;--light-surface:#fff;--light-inset:#edf2eb;
+ --light-line:#d5ded5;--light-text:#24332c;--light-muted:#637168;
+ --light-active:#e5f2d8;--light-green:#365d19;--light-focus:#4c772c;
+}
+/* Keep the lime brand fill while giving small text a readable green. */
+:root[data-theme=light] :is(button,a,input,textarea,select):focus-visible{outline-color:var(--light-focus)}
+:root[data-theme=light] button{color:var(--light-text);background:#f1f5ee;border-color:var(--light-line)}
+:root[data-theme=light] button:hover{background:#e5ecdf;border-color:#a2b598}
+:root[data-theme=light] button.primary{background:var(--accent);border-color:#a0ce47;color:#172006}
+:root[data-theme=light] button.primary:hover{background:#ccff73;border-color:#8dbb37}
+:root[data-theme=light] :is(button.quiet,button.icon){background:transparent;border-color:transparent}
+:root[data-theme=light] :is(button.quiet,button.icon):hover{background:var(--light-inset)}
+:root[data-theme=light] :is(input,textarea,select){color:var(--light-text);background:#fff;border-color:#bdcbbc}
+:root[data-theme=light] :is(input,textarea)::placeholder{color:#6c7b70}
+:root[data-theme=light] :is(input[type=range],input[type=checkbox]){accent-color:var(--light-focus)}
+:root[data-theme=light] :is(.field,.checkbox){color:#4c5e51}
+:root[data-theme=light] :is(.eyebrow,.hint,.empty,.boot,.nav-caption,.auth-note){color:var(--light-muted)}
+:root[data-theme=light] .error{background:#fff0e9;border-color:#e8bcaa;color:#8c351e}
+:root[data-theme=light] .success{color:var(--light-green)}
+:root[data-theme=light] .chip{color:var(--light-green);border-color:#a7c18b;background:#eff7e6}
+:root[data-theme=light] :is(.search,.tool-panel .search){background:#fff;color:var(--light-muted);border-color:#bdcbbc}
+:root[data-theme=light] :is(.search input,.tool-panel .search input){background:transparent}
+:root[data-theme=light] .avatar{background:#eaf0e3;color:#42602c;border-color:#c2cfb7}
+:root[data-theme=light] .text-link{color:var(--light-text)}
+:root[data-theme=light] .dialog{color:var(--light-text);background:#fff;border-color:#c3d0bf;box-shadow:0 24px 90px #21321e30}
+:root[data-theme=light] .dialog::backdrop{background:#27372d66}
+:root[data-theme=light] :is(.dialog footer,.stats,.stats>div,.tabs,.account){border-color:var(--light-line)}
+:root[data-theme=light] .size-presets small{color:var(--light-muted)}
+:root[data-theme=light] .sidebar{background:#fff;border-color:var(--light-line)}
+:root[data-theme=light] .brand small{color:var(--light-muted)}
+:root[data-theme=light] .brand i{color:var(--light-green)}
+:root[data-theme=light] .workspace-switch{border-color:var(--light-line);color:var(--light-text)}
+:root[data-theme=light] :is(.workspace-switch small,.workspace-switch>span:last-child,.account small,.account button){color:var(--light-muted)}
+:root[data-theme=light] .workspace-icon{background:var(--light-active);color:var(--light-green)}
+:root[data-theme=light] .sidebar nav a{color:#56685c}
+:root[data-theme=light] .sidebar nav a:hover{background:#f0f5eb;color:var(--light-text)}
+:root[data-theme=light] .sidebar nav a.active{background:var(--light-active);color:var(--light-green)}
+:root[data-theme=light] .sidebar nav a.active:after{background:var(--light-green)}
+:root[data-theme=light] .sidebar-tip{background:linear-gradient(140deg,#f3f8e9,#e9f0e3);border-color:#d0dec1}
+:root[data-theme=light] .sidebar-tip .tiny-spark{color:#51722c}
+:root[data-theme=light] .sidebar-tip p{color:var(--light-muted)}
+:root[data-theme=light] :is(.sidebar-tip button,.welcome-banner button){background:#e1edcf;border-color:#b5ca9c;color:var(--light-green)}
+:root[data-theme=light] .main-area{background:var(--light-bg)}
+:root[data-theme=light] .workspace-top{border-color:var(--light-line);color:var(--light-muted);background:#ffffffb3}
+:root[data-theme=light] .workspace-top b{color:var(--light-text)}
+:root[data-theme=light] .status-dot{color:var(--light-muted)}
+:root[data-theme=light] .status-dot:before{background:#638c3a}
+:root[data-theme=light] .welcome-banner{background:#eaf1df;border-color:#cad9bb}
+:root[data-theme=light] .welcome-banner h2 span{color:var(--light-green)}
+:root[data-theme=light] :is(.welcome-banner p,.banner-index,.stats span,.stats svg){color:#596c4d}
+:root[data-theme=light] .section-heading h2>span{background:#e4ebe0;color:#52654d}
+:root[data-theme=light] :is(.section-heading button,.section-heading svg){color:var(--light-muted)}
+:root[data-theme=light] :is(.preview-surface,.template-surface,.export-preview,.poster-preview,.version-preview){background:#e7ece3;border-color:#ccd8c6}
+:root[data-theme=light] .hover-open{background:#fffffff0;color:var(--light-green)}
+:root[data-theme=light] :is(.card-info>span,.card-info>small){color:var(--light-muted)}
+:root[data-theme=light] .card-actions{background:var(--light-bg)}
+:root[data-theme=light] :is(.card-actions button,.delete-template){background:transparent;color:var(--light-muted);border:0}
+:root[data-theme=light] .new-card{background:#eef4e8;border-color:#acbf9b;color:#49633a}
+:root[data-theme=light] :is(.new-card svg,.new-card small){color:#657d52}
+:root[data-theme=light] .new-card:hover{background:#e5efd9;border-color:#7a9d53;color:var(--light-green)}
+:root[data-theme=light] .tabs button{background:transparent;color:var(--light-muted);border-color:transparent}
+:root[data-theme=light] .asset-surface{background:repeating-conic-gradient(#f3f6f0 0% 25%,#e5ebe0 0% 50%) 50%/16px 16px;border-color:var(--light-line)}
+:root[data-theme=light] .upload-strip{background:#edf4e5;border-color:#a9bf97}
+:root[data-theme=light] :is(.upload-strip>svg,.upload-strip p,.upload-strip>label){color:#577346}
+:root[data-theme=light] .permission-note{background:#edf4e7;border-color:#c8d8bc;color:#536a49}
+:root[data-theme=light] :is(.permission-note b,.permission-note svg){color:var(--light-green)}
+:root[data-theme=light] .team-table th{background:#eaf0e5;color:#52674b;border-color:var(--light-line)}
+:root[data-theme=light] .team-table td{color:#50624f;border-color:var(--light-line)}
+:root[data-theme=light] .team-table td:first-child b{color:var(--light-text)}
+:root[data-theme=light] .team-table td small{color:var(--light-muted)}
+:root[data-theme=light] .team-table button{background:transparent;border-color:var(--light-line)}
+:root[data-theme=light] .auth{background:#f8faf5}
+:root[data-theme=light] .auth-art{background:#eaf2de;border-color:#c8d8b8}
+:root[data-theme=light] .auth-art h1{color:#293d24}
+:root[data-theme=light] .auth-art h1 em{color:#486d25}
+:root[data-theme=light] :is(.auth-art .eyebrow,.auth-art>p:not(.eyebrow),.auth-box>.eyebrow){color:#5e764d}
+:root[data-theme=light] .auth-box input{background:#fff}
+:root[data-theme=light] .editor{background:var(--light-bg)}
+:root[data-theme=light] .editor-top{background:#fff;border-color:var(--light-line)}
+:root[data-theme=light] .project-name{background:transparent;border-color:transparent}
+:root[data-theme=light] .project-name:hover{border-color:#bdcbbc}
+:root[data-theme=light] :is(.save-state,.save-state.saved){color:#587246}
+:root[data-theme=light] :is(.save-state.review,.save-state.error,.save-state.conflict){color:#a34722}
+:root[data-theme=light] .undo-buttons{border-color:var(--light-line)}
+:root[data-theme=light] .mode-switch{background:#f0f4eb;border-color:var(--light-line)}
+:root[data-theme=light] .mode-switch button{background:transparent;color:var(--light-muted)}
+:root[data-theme=light] .editor-alert{background:#fff3df;border-color:#e6c396;color:#88551e}
+:root[data-theme=light] .editor-alert button{background:#ffebc9;border-color:#d2ae7c;color:#774717}
+:root[data-theme=light] :is(.tool-rail,.tool-panel,.properties-panel){background:#fff;border-color:var(--light-line)}
+:root[data-theme=light] .tool-rail button{background:transparent;color:#61715e}
+:root[data-theme=light] :is(.panel-title,.panel-section,.preset-toolbar,.preset-categories){border-color:var(--light-line)}
+:root[data-theme=light] :is(.panel-title span,.panel-section .field>span){color:var(--light-muted)}
+:root[data-theme=light] :is(.panel-section h3,.properties-panel details>summary){color:#4e634b}
+:root[data-theme=light] :is(.panel-section input,.panel-section select,.panel-section textarea){background:#fff;border-color:#bdcbbc}
+:root[data-theme=light] :is(.mini-assets button,.shape-grid button){background:#f0f5eb;border-color:var(--light-line)}
+:root[data-theme=light] .layer.selected{background:var(--light-active);border-color:#9ebd7f}
+:root[data-theme=light] .layer button{background:transparent;border:0;color:#62785a}
+:root[data-theme=light] .layer button.layer-name{color:var(--light-text)}
+:root[data-theme=light] .layer-name>span:first-child{color:#65804f}
+:root[data-theme=light] .layer-footer{background:#f3f7ee;border-color:var(--light-line)}
+:root[data-theme=light] .layer-footer button{background:transparent;border:0;color:#59734c}
+:root[data-theme=light] .canvas-label{background:#f4f7ef;border-color:var(--light-line);color:#617456}
+:root[data-theme=light] .canvas-workspace{background-color:#e8ede3;background-image:radial-gradient(#bdcabb 1px,transparent 1px)}
+:root[data-theme=light] .canvas-stage>.canvas-container{box-shadow:0 12px 38px #25342026,0 0 0 1px #bdc9b8}
+:root[data-theme=light] .canvas-footer{background:#f6f9f2;border-color:var(--light-line);color:#607453}
+:root[data-theme=light] .canvas-footer button{background:transparent;border-color:transparent;color:#52694a}
+:root[data-theme=light] .canvas-footer select{background:#e9f0e2;color:#52694a}
+:root[data-theme=light] .align-tools button{background:transparent;border:0;color:#607653}
+:root[data-theme=light] .color-control{background:#fff;border-color:#bdcbbc}
+:root[data-theme=light] .color-control input{background:transparent;border:0}
+:root[data-theme=light] .segmented{border-color:var(--light-line)}
+:root[data-theme=light] .segmented button{background:#f1f5ed;color:#59704e;border:0}
+:root[data-theme=light] .quick-image{background:#e9f0e2;border-color:var(--light-line)}
+:root[data-theme=light] .drop-overlay{background:#e4f2d7ed;border-color:#6a923f;color:var(--light-green)}
+:root[data-theme=light] .export-size{background:#edf4e5;color:#58704a}
+:root[data-theme=light] .export-size strong{color:#36562a}
+:root[data-theme=light] .version-list button{background:transparent;border-color:transparent}
+:root[data-theme=light] .version-list small{color:#627b55}
+:root[data-theme=light] .preset-categories button{background:transparent;color:#5e7255}
+:root[data-theme=light] .preset-insert{background:#f3f7ee;border-color:var(--light-line)}
+:root[data-theme=light] .preset-insert:hover{border-color:#799e51}
+:root[data-theme=light] .preset-insert b{color:var(--light-text)}
+:root[data-theme=light] .preset-insert small{color:var(--light-muted)}
+:root[data-theme=light] .preset-delete{background:#eef4e7;border-color:#b7c9a7}
+:root[data-theme=light] .group-fields button{background:#f5f8f0;border-color:var(--light-line)}
+:root[data-theme=light] .child-properties{background:#f5f8f0;border-color:#c9d9bb}
+:root[data-theme=light] .child-properties h4{color:var(--light-green)}
+:root[data-theme=light] .group-edit-hint{background:#edf5e4;border-color:#c4d5b3;color:#506b3f}
+:root[data-theme=light] :is(.size-presets .active,.tabs .active,.mode-switch .active,.tool-rail .active,.segmented .active,.version-list .active,.preset-categories .active,.group-fields .active,.font-shortcuts .active){background:var(--light-active);color:var(--light-green);border-color:#9ebd7f}
+:root[data-theme=light] :is(.font-result .selected,.font-result .favorite){color:var(--light-green);border-color:#9ebd7f}
+:root[data-theme=light] ::-webkit-scrollbar-track{background:#eff3e9}
+:root[data-theme=light] ::-webkit-scrollbar-thumb{background:#b8c7aa}
+:root[data-theme=light] ::-webkit-scrollbar-thumb:hover{background:#94ab80}
+@media(max-width:950px){.workspace-actions{gap:12px}.workspace-actions .status-dot{display:none}.auth-theme{top:18px;right:18px}}

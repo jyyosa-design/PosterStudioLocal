@@ -1,0 +1,1873 @@
+[
+  {
+    "id": "component-deconstruct-broken",
+    "name": "破碎字组",
+    "category": "解构视觉组件",
+    "tags": [
+      "破碎字组",
+      "解构排版",
+      "错位文字",
+      "broken-type"
+    ],
+    "width": 840,
+    "height": 360,
+    "background": "transparent",
+    "elements": [
+      {
+        "type": "rect",
+        "name": "墨色底衬",
+        "x": 40,
+        "y": 48,
+        "width": 540,
+        "height": 264,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "破碎字-破",
+        "x": 64,
+        "y": 64,
+        "width": 110,
+        "height": 140,
+        "fill": "#F4EFE6",
+        "text": "破",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 96,
+        "fontWeight": 900,
+        "textAlign": "left",
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "破碎字-碎",
+        "x": 168,
+        "y": 96,
+        "width": 110,
+        "height": 140,
+        "fill": "#F4EFE6",
+        "text": "碎",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 96,
+        "fontWeight": 900,
+        "textAlign": "left",
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "破碎字-重",
+        "x": 280,
+        "y": 56,
+        "width": 110,
+        "height": 140,
+        "fill": "#D62828",
+        "text": "字",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 96,
+        "fontWeight": 900,
+        "textAlign": "left",
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "英文断词-BROKEN",
+        "x": 64,
+        "y": 232,
+        "width": 200,
+        "height": 40,
+        "fill": "#F4EFE6",
+        "text": "BROKEN",
+        "fontFamily": "Arial",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 80,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "英文断词-TYPE",
+        "x": 288,
+        "y": 232,
+        "width": 160,
+        "height": 40,
+        "fill": "#D62828",
+        "text": "TYPE",
+        "fontFamily": "Arial",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 120,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "字片-红",
+        "x": 608,
+        "y": 72,
+        "width": 96,
+        "height": 112,
+        "fill": "#D62828",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.32
+          },
+          {
+            "x": 0.75,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0.65
+          },
+          {
+            "x": 0.22,
+            "y": 1
+          }
+        ],
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "字片-黑",
+        "x": 648,
+        "y": 200,
+        "width": 88,
+        "height": 96,
+        "fill": "#161616",
+        "points": [
+          {
+            "x": 0.18,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0.12
+          },
+          {
+            "x": 0.8,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 0.78
+          }
+        ],
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "斜线-强调",
+        "x": 600,
+        "y": 304,
+        "width": 180,
+        "height": 10,
+        "fill": "#D62828",
+        "rotation": -12,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "断笔短画",
+        "x": 64,
+        "y": 284,
+        "width": 140,
+        "height": 8,
+        "fill": "#D62828",
+        "editable": true,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "component-deconstruct-offset",
+    "name": "错位标签",
+    "category": "解构视觉组件",
+    "tags": [
+      "错位标签",
+      "标签组件",
+      "网格错位",
+      "offset-label"
+    ],
+    "width": 640,
+    "height": 240,
+    "background": "transparent",
+    "elements": [
+      {
+        "type": "rect",
+        "name": "红色标签底层",
+        "x": 72,
+        "y": 64,
+        "width": 260,
+        "height": 56,
+        "fill": "#D62828",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "黑色标签上层",
+        "x": 96,
+        "y": 84,
+        "width": 260,
+        "height": 56,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "标签主字",
+        "x": 116,
+        "y": 96,
+        "width": 220,
+        "height": 40,
+        "fill": "#F4EFE6",
+        "text": "错位标签",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 20,
+        "editable": true,
+        "locked": false,
+        "role": "component.label"
+      },
+      {
+        "type": "text",
+        "name": "辅助字-上",
+        "x": 400,
+        "y": 72,
+        "width": 180,
+        "height": 28,
+        "fill": "#161616",
+        "text": "双层错位",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 18,
+        "fontWeight": 500,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 20,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "辅助字-下",
+        "x": 400,
+        "y": 116,
+        "width": 180,
+        "height": 28,
+        "fill": "#D62828",
+        "text": "OFFSET / 02",
+        "fontFamily": "Arial",
+        "fontSize": 18,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 60,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "错位短线",
+        "x": 96,
+        "y": 168,
+        "width": 100,
+        "height": 6,
+        "fill": "#D62828",
+        "editable": true,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "component-deconstruct-fragment",
+    "name": "碎片图框",
+    "category": "解构视觉组件",
+    "tags": [
+      "碎片图框",
+      "撕纸边缘",
+      "多边形裁切",
+      "fragment-frame"
+    ],
+    "width": 700,
+    "height": 550,
+    "background": "transparent",
+    "elements": [
+      {
+        "type": "image",
+        "name": "主图-可替换",
+        "x": 70,
+        "y": 60,
+        "width": 480,
+        "height": 400,
+        "src": "/demo/deconstruct-sneaker.png",
+        "fit": "cover",
+        "cropX": 0,
+        "cropY": 0,
+        "clip": {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.04,
+              "y": 0.1
+            },
+            {
+              "x": 0.88,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0.7
+            },
+            {
+              "x": 0.72,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 0.82
+            }
+          ]
+        },
+        "editable": true,
+        "locked": false,
+        "role": "product.main"
+      },
+      {
+        "type": "rect",
+        "name": "图框细描边",
+        "x": 70,
+        "y": 60,
+        "width": 480,
+        "height": 400,
+        "fill": "transparent",
+        "stroke": "#1A1A1A",
+        "strokeWidth": 2,
+        "points": [
+          {
+            "x": 0.04,
+            "y": 0.1
+          },
+          {
+            "x": 0.88,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0.7
+          },
+          {
+            "x": 0.72,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 0.82
+          }
+        ],
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "编号-01",
+        "x": 580,
+        "y": 72,
+        "width": 72,
+        "height": 36,
+        "fill": "#C1121F",
+        "text": "01",
+        "fontFamily": "Arial",
+        "fontSize": 24,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 0,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "标签-碎片图框",
+        "x": 70,
+        "y": 480,
+        "width": 220,
+        "height": 28,
+        "fill": "#1A1A1A",
+        "text": "碎片图框",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 18,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 30,
+        "editable": true,
+        "locked": false,
+        "role": "component.label"
+      },
+      {
+        "type": "rect",
+        "name": "角标-左上",
+        "x": 36,
+        "y": 36,
+        "width": 36,
+        "height": 36,
+        "fill": "transparent",
+        "stroke": "#C1121F",
+        "strokeWidth": 3,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "角标-右下",
+        "x": 628,
+        "y": 478,
+        "width": 36,
+        "height": 36,
+        "fill": "transparent",
+        "stroke": "#1A1A1A",
+        "strokeWidth": 3,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "强调碎片",
+        "x": 560,
+        "y": 280,
+        "width": 90,
+        "height": 110,
+        "fill": "#C1121F",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.22
+          },
+          {
+            "x": 0.82,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0.72
+          },
+          {
+            "x": 0.18,
+            "y": 1
+          }
+        ],
+        "editable": true,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "component-deconstruct-diagonal",
+    "name": "斜切面板",
+    "category": "解构视觉组件",
+    "tags": [
+      "斜切面板",
+      "对角构图",
+      "多边形面板",
+      "diagonal-panel"
+    ],
+    "width": 800,
+    "height": 360,
+    "background": "transparent",
+    "elements": [
+      {
+        "type": "rect",
+        "name": "斜切面板-主",
+        "x": 32,
+        "y": 32,
+        "width": 460,
+        "height": 296,
+        "fill": "#161616",
+        "points": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0
+          },
+          {
+            "x": 0.68,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 1
+          }
+        ],
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "斜切面板-强调",
+        "x": 340,
+        "y": 32,
+        "width": 428,
+        "height": 296,
+        "fill": "#E85D04",
+        "points": [
+          {
+            "x": 0.38,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 1
+          }
+        ],
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "大字-斜切",
+        "x": 64,
+        "y": 72,
+        "width": 200,
+        "height": 110,
+        "fill": "#F4EFE6",
+        "text": "斜切",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 72,
+        "fontWeight": 900,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 40,
+        "editable": true,
+        "locked": false,
+        "role": "component.label"
+      },
+      {
+        "type": "text",
+        "name": "小字-说明",
+        "x": 64,
+        "y": 200,
+        "width": 220,
+        "height": 28,
+        "fill": "#F4EFE6",
+        "text": "对角可编辑面板",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 18,
+        "fontWeight": 500,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 20,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "英文-副题",
+        "x": 420,
+        "y": 80,
+        "width": 280,
+        "height": 40,
+        "fill": "#161616",
+        "text": "DIAGONAL",
+        "fontFamily": "Arial",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 80,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "方向箭头",
+        "x": 480,
+        "y": 180,
+        "width": 160,
+        "height": 56,
+        "fill": "#161616",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.32
+          },
+          {
+            "x": 0.58,
+            "y": 0.32
+          },
+          {
+            "x": 0.58,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0.5
+          },
+          {
+            "x": 0.58,
+            "y": 1
+          },
+          {
+            "x": 0.58,
+            "y": 0.68
+          },
+          {
+            "x": 0,
+            "y": 0.68
+          }
+        ],
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "箭头短注",
+        "x": 480,
+        "y": 252,
+        "width": 180,
+        "height": 28,
+        "fill": "#161616",
+        "text": "单向斜切",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 20,
+        "editable": true,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "component-deconstruct-cutout",
+    "name": "镂空标题",
+    "category": "解构视觉组件",
+    "tags": [
+      "镂空标题",
+      "切割文字",
+      "knockout",
+      "cutout-title"
+    ],
+    "width": 840,
+    "height": 360,
+    "background": "transparent",
+    "elements": [
+      {
+        "type": "rect",
+        "name": "强调色条",
+        "x": 48,
+        "y": 168,
+        "width": 744,
+        "height": 14,
+        "fill": "#F25C54",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "实心主词-镂空标题",
+        "x": 80,
+        "y": 88,
+        "width": 520,
+        "height": 110,
+        "fill": "#161616",
+        "text": "镂空标题",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 72,
+        "fontWeight": 900,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 40,
+        "editable": true,
+        "locked": false,
+        "role": "component.label",
+        "textLink": "cutout-zh"
+      },
+      {
+        "type": "text",
+        "name": "空心主词-镂空标题",
+        "x": 108,
+        "y": 112,
+        "width": 520,
+        "height": 110,
+        "fill": "transparent",
+        "stroke": "#F25C54",
+        "strokeWidth": 4,
+        "text": "镂空标题",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 72,
+        "fontWeight": 900,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 40,
+        "editable": true,
+        "locked": false,
+        "textLink": "cutout-zh"
+      },
+      {
+        "type": "text",
+        "name": "实心英文-CUTOUT",
+        "x": 80,
+        "y": 220,
+        "width": 280,
+        "height": 40,
+        "fill": "#161616",
+        "text": "CUTOUT",
+        "fontFamily": "Arial",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 100,
+        "editable": true,
+        "locked": false,
+        "textLink": "cutout-en"
+      },
+      {
+        "type": "text",
+        "name": "空心英文-CUTOUT",
+        "x": 104,
+        "y": 236,
+        "width": 280,
+        "height": 40,
+        "fill": "transparent",
+        "stroke": "#F25C54",
+        "strokeWidth": 3,
+        "text": "CUTOUT",
+        "fontFamily": "Arial",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 100,
+        "editable": true,
+        "locked": false,
+        "textLink": "cutout-en"
+      }
+    ]
+  },
+  {
+    "id": "component-deconstruct-collage",
+    "name": "纸张拼贴",
+    "category": "解构视觉组件",
+    "tags": [
+      "纸张拼贴",
+      "撕纸",
+      "矢量纹理",
+      "paper-collage"
+    ],
+    "width": 800,
+    "height": 600,
+    "background": "transparent",
+    "elements": [
+      {
+        "type": "rect",
+        "name": "纸片-纸色",
+        "x": 48,
+        "y": 72,
+        "width": 300,
+        "height": 220,
+        "fill": "#D7C4A8",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.05
+          },
+          {
+            "x": 0.95,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0.42
+          },
+          {
+            "x": 0.94,
+            "y": 1
+          },
+          {
+            "x": 0.06,
+            "y": 0.92
+          },
+          {
+            "x": 0,
+            "y": 0.5
+          }
+        ],
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "纸片-米白",
+        "x": 260,
+        "y": 48,
+        "width": 280,
+        "height": 250,
+        "fill": "#F3EBDD",
+        "points": [
+          {
+            "x": 0.04,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0.08
+          },
+          {
+            "x": 0.96,
+            "y": 0.55
+          },
+          {
+            "x": 1,
+            "y": 0.9
+          },
+          {
+            "x": 0.1,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 0.48
+          }
+        ],
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "纸片-深棕",
+        "x": 470,
+        "y": 120,
+        "width": 270,
+        "height": 310,
+        "fill": "#3D2B1F",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.1
+          },
+          {
+            "x": 0.9,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0.62
+          },
+          {
+            "x": 0.82,
+            "y": 1
+          },
+          {
+            "x": 0.05,
+            "y": 0.9
+          }
+        ],
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "image",
+        "name": "产品图-独立",
+        "x": 140,
+        "y": 180,
+        "width": 280,
+        "height": 280,
+        "src": "/demo/sneaker.png",
+        "fit": "contain",
+        "cropX": 0,
+        "cropY": 0,
+        "editable": true,
+        "locked": false,
+        "role": "product.main"
+      },
+      {
+        "type": "text",
+        "name": "标签-主",
+        "x": 64,
+        "y": 480,
+        "width": 220,
+        "height": 36,
+        "fill": "#3D2B1F",
+        "text": "纸张拼贴",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 24,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 30,
+        "editable": true,
+        "locked": false,
+        "role": "component.label"
+      },
+      {
+        "type": "text",
+        "name": "标签-英文",
+        "x": 64,
+        "y": 524,
+        "width": 240,
+        "height": 28,
+        "fill": "#C45C26",
+        "text": "PAPER COLLAGE",
+        "fontFamily": "Arial",
+        "fontSize": 18,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 60,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "标签-短注",
+        "x": 500,
+        "y": 48,
+        "width": 200,
+        "height": 28,
+        "fill": "#3D2B1F",
+        "text": "错位纸片 · 可编辑",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 20,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "胶带条",
+        "x": 280,
+        "y": 36,
+        "width": 120,
+        "height": 28,
+        "fill": "#C45C26",
+        "opacity": 0.7,
+        "rotation": -6,
+        "editable": true,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "component-deconstruct-badge",
+    "name": "实验徽标",
+    "category": "解构视觉组件",
+    "tags": [
+      "实验徽标",
+      "印章",
+      "环形结构",
+      "badge-seal"
+    ],
+    "width": 480,
+    "height": 480,
+    "background": "transparent",
+    "elements": [
+      {
+        "type": "ellipse",
+        "name": "圆环-外",
+        "x": 60,
+        "y": 56,
+        "width": 360,
+        "height": 360,
+        "fill": "transparent",
+        "stroke": "#1B1B1B",
+        "strokeWidth": 5,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "圆环-内",
+        "x": 104,
+        "y": 100,
+        "width": 272,
+        "height": 272,
+        "fill": "transparent",
+        "stroke": "#B5171E",
+        "strokeWidth": 3,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "错位标签块",
+        "x": 220,
+        "y": 320,
+        "width": 190,
+        "height": 48,
+        "fill": "#B5171E",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "标签字-SEAL",
+        "x": 236,
+        "y": 332,
+        "width": 158,
+        "height": 32,
+        "fill": "#F8F4E8",
+        "text": "SEAL",
+        "fontFamily": "Arial",
+        "fontSize": 22,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 60,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "编号-07",
+        "x": 190,
+        "y": 150,
+        "width": 100,
+        "height": 40,
+        "fill": "#1B1B1B",
+        "text": "07",
+        "fontFamily": "Arial",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "textAlign": "center",
+        "lineHeight": 1.35,
+        "letterSpacing": 0,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "主字-实验",
+        "x": 165,
+        "y": 200,
+        "width": 150,
+        "height": 52,
+        "fill": "#1B1B1B",
+        "text": "实验",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 36,
+        "fontWeight": 900,
+        "textAlign": "center",
+        "lineHeight": 1.35,
+        "letterSpacing": 40,
+        "editable": true,
+        "locked": false,
+        "role": "component.label"
+      },
+      {
+        "type": "text",
+        "name": "英文副字-BADGE",
+        "x": 155,
+        "y": 268,
+        "width": 170,
+        "height": 28,
+        "fill": "#1B1B1B",
+        "text": "BADGE",
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 700,
+        "textAlign": "center",
+        "lineHeight": 1.35,
+        "letterSpacing": 80,
+        "editable": true,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "component-deconstruct-antigrid",
+    "name": "错位网格",
+    "category": "解构视觉组件",
+    "tags": [
+      "错位网格",
+      "反网格",
+      "模块错位",
+      "anti-grid"
+    ],
+    "width": 800,
+    "height": 580,
+    "background": "transparent",
+    "elements": [
+      {
+        "type": "rect",
+        "name": "框-大横幅",
+        "x": 40,
+        "y": 40,
+        "width": 360,
+        "height": 200,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "编号-01",
+        "x": 64,
+        "y": 116,
+        "width": 120,
+        "height": 52,
+        "fill": "#F4EFE6",
+        "text": "01",
+        "fontFamily": "Arial",
+        "fontSize": 36,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 0,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "框-高竖幅",
+        "x": 430,
+        "y": 32,
+        "width": 150,
+        "height": 320,
+        "fill": "transparent",
+        "stroke": "#161616",
+        "strokeWidth": 3,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "编号-02",
+        "x": 455,
+        "y": 166,
+        "width": 100,
+        "height": 52,
+        "fill": "#161616",
+        "text": "02",
+        "fontFamily": "Arial",
+        "fontSize": 36,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 0,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "框-小方块",
+        "x": 72,
+        "y": 272,
+        "width": 110,
+        "height": 110,
+        "fill": "#D62828",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "编号-03",
+        "x": 86,
+        "y": 302,
+        "width": 82,
+        "height": 52,
+        "fill": "#F4EFE6",
+        "text": "03",
+        "fontFamily": "Arial",
+        "fontSize": 36,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 0,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "框-长条幅",
+        "x": 220,
+        "y": 320,
+        "width": 500,
+        "height": 88,
+        "fill": "transparent",
+        "stroke": "#D62828",
+        "strokeWidth": 3,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "编号-04",
+        "x": 248,
+        "y": 338,
+        "width": 120,
+        "height": 52,
+        "fill": "#D62828",
+        "text": "04",
+        "fontFamily": "Arial",
+        "fontSize": 36,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 0,
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "主标签-错位网格",
+        "x": 220,
+        "y": 448,
+        "width": 240,
+        "height": 36,
+        "fill": "#161616",
+        "text": "错位网格",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 24,
+        "fontWeight": 700,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 30,
+        "editable": true,
+        "locked": false,
+        "role": "component.label"
+      },
+      {
+        "type": "text",
+        "name": "副说明",
+        "x": 220,
+        "y": 496,
+        "width": 280,
+        "height": 28,
+        "fill": "#161616",
+        "text": "四框比例刻意不等",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 20,
+        "editable": true,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "component-deconstruct-noise",
+    "name": "印刷网点",
+    "category": "解构视觉组件",
+    "tags": [
+      "印刷网点",
+      "半调",
+      "矢量纹理",
+      "halftone"
+    ],
+    "width": 700,
+    "height": 400,
+    "background": "transparent",
+    "elements": [
+      {
+        "type": "ellipse",
+        "name": "网点-01",
+        "x": 48,
+        "y": 50,
+        "width": 4,
+        "height": 4,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-02",
+        "x": 120,
+        "y": 48,
+        "width": 5,
+        "height": 5,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-03",
+        "x": 210,
+        "y": 52,
+        "width": 6,
+        "height": 6,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-04",
+        "x": 330,
+        "y": 50,
+        "width": 7,
+        "height": 7,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-05",
+        "x": 480,
+        "y": 48,
+        "width": 9,
+        "height": 9,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-06",
+        "x": 620,
+        "y": 52,
+        "width": 11,
+        "height": 11,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-07",
+        "x": 42,
+        "y": 92,
+        "width": 5,
+        "height": 5,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-08",
+        "x": 105,
+        "y": 90,
+        "width": 6,
+        "height": 6,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-09",
+        "x": 185,
+        "y": 94,
+        "width": 8,
+        "height": 8,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-10",
+        "x": 285,
+        "y": 92,
+        "width": 10,
+        "height": 10,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-11",
+        "x": 410,
+        "y": 90,
+        "width": 12,
+        "height": 12,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-12",
+        "x": 545,
+        "y": 94,
+        "width": 14,
+        "height": 14,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-13",
+        "x": 655,
+        "y": 92,
+        "width": 16,
+        "height": 16,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-14",
+        "x": 40,
+        "y": 136,
+        "width": 6,
+        "height": 6,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-15",
+        "x": 95,
+        "y": 134,
+        "width": 7,
+        "height": 7,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-16",
+        "x": 160,
+        "y": 138,
+        "width": 9,
+        "height": 9,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-17",
+        "x": 245,
+        "y": 136,
+        "width": 11,
+        "height": 11,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-18",
+        "x": 345,
+        "y": 134,
+        "width": 13,
+        "height": 13,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-19",
+        "x": 460,
+        "y": 138,
+        "width": 15,
+        "height": 15,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-20",
+        "x": 575,
+        "y": 136,
+        "width": 17,
+        "height": 17,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-21",
+        "x": 660,
+        "y": 134,
+        "width": 18,
+        "height": 18,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-22",
+        "x": 38,
+        "y": 180,
+        "width": 7,
+        "height": 7,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-23",
+        "x": 88,
+        "y": 178,
+        "width": 9,
+        "height": 9,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-24",
+        "x": 148,
+        "y": 182,
+        "width": 11,
+        "height": 11,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-25",
+        "x": 220,
+        "y": 180,
+        "width": 13,
+        "height": 13,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-26",
+        "x": 305,
+        "y": 178,
+        "width": 15,
+        "height": 15,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-27",
+        "x": 400,
+        "y": 182,
+        "width": 17,
+        "height": 17,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-28",
+        "x": 505,
+        "y": 180,
+        "width": 18,
+        "height": 18,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-29",
+        "x": 600,
+        "y": 178,
+        "width": 20,
+        "height": 20,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-30",
+        "x": 665,
+        "y": 182,
+        "width": 20,
+        "height": 20,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-31",
+        "x": 36,
+        "y": 224,
+        "width": 8,
+        "height": 8,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-32",
+        "x": 82,
+        "y": 222,
+        "width": 10,
+        "height": 10,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-33",
+        "x": 138,
+        "y": 226,
+        "width": 12,
+        "height": 12,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-34",
+        "x": 205,
+        "y": 224,
+        "width": 14,
+        "height": 14,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-35",
+        "x": 285,
+        "y": 222,
+        "width": 16,
+        "height": 16,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-36",
+        "x": 375,
+        "y": 226,
+        "width": 18,
+        "height": 18,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-37",
+        "x": 475,
+        "y": 224,
+        "width": 20,
+        "height": 20,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-38",
+        "x": 575,
+        "y": 222,
+        "width": 22,
+        "height": 22,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-39",
+        "x": 655,
+        "y": 226,
+        "width": 22,
+        "height": 22,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-40",
+        "x": 34,
+        "y": 268,
+        "width": 10,
+        "height": 10,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-41",
+        "x": 76,
+        "y": 266,
+        "width": 12,
+        "height": 12,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-42",
+        "x": 128,
+        "y": 270,
+        "width": 14,
+        "height": 14,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-43",
+        "x": 188,
+        "y": 268,
+        "width": 16,
+        "height": 16,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-44",
+        "x": 258,
+        "y": 266,
+        "width": 18,
+        "height": 18,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-45",
+        "x": 338,
+        "y": 270,
+        "width": 19,
+        "height": 19,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-46",
+        "x": 425,
+        "y": 268,
+        "width": 20,
+        "height": 20,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-47",
+        "x": 515,
+        "y": 266,
+        "width": 22,
+        "height": 22,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-48",
+        "x": 600,
+        "y": 270,
+        "width": 22,
+        "height": 22,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "ellipse",
+        "name": "网点-49",
+        "x": 660,
+        "y": 268,
+        "width": 24,
+        "height": 24,
+        "fill": "#161616",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "rect",
+        "name": "短标记-可改色",
+        "x": 36,
+        "y": 330,
+        "width": 72,
+        "height": 12,
+        "fill": "#D62828",
+        "editable": true,
+        "locked": false
+      },
+      {
+        "type": "text",
+        "name": "说明-半调",
+        "x": 124,
+        "y": 320,
+        "width": 280,
+        "height": 28,
+        "fill": "#161616",
+        "text": "稀疏至密半调网点",
+        "fontFamily": "Noto Sans SC",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "textAlign": "left",
+        "lineHeight": 1.35,
+        "letterSpacing": 20,
+        "editable": true,
+        "locked": false,
+        "role": "component.label"
+      }
+    ]
+  }
+]

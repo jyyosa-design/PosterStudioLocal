@@ -1,0 +1,197 @@
+.inspector .inspector-tabs:has(button:nth-child(4)) button {
+  padding: 0 7px;
+  white-space: nowrap;
+}
+.portrait-entry p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+dialog.portrait-studio[open] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 296px;
+  grid-template-rows: 56px minmax(0, 1fr) 48px;
+  width: 100vw;
+  height: 100dvh;
+  max-width: 100vw;
+  max-height: 100dvh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #1a1b1e;
+  color: #f1f2f4;
+  font-size: 13px;
+  accent-color: #ff794f;
+}
+.portrait-studio :is(header, footer, nav) {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.portrait-studio :is(header, footer) {
+  padding: 0 16px;
+}
+.portrait-studio header {
+  grid-column: 1/-1;
+  border-bottom: 1px solid #36383c;
+}
+.portrait-studio header strong {
+  font-size: 16px;
+  white-space: nowrap;
+}
+.portrait-studio span {
+  margin-left: 10px;
+  flex: 1;
+  color: #bdc2cd;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.portrait-studio button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 10px;
+  min-height: 32px;
+  background: #303238;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #f3f4f6;
+  font-size: 13px;
+  cursor: pointer;
+}
+.portrait-studio button:hover {
+  background: #42454d;
+}
+.portrait-studio button[aria-pressed='true'] {
+  border-color: #ff956e;
+  color: #ffae92;
+  background: #493029;
+}
+.portrait-studio button.commit {
+  background: #ff7145;
+  color: #1d1210;
+  font-weight: 650;
+}
+.portrait-studio button:disabled,
+.portrait-studio fieldset:disabled label {
+  opacity: 0.48;
+  cursor: default;
+}
+.portrait-view {
+  overflow: auto;
+  background: #101113;
+}
+.portrait-view > div {
+  display: grid;
+  place-items: center;
+  container-type: size;
+  min-width: 100%;
+  min-height: 100%;
+}
+.portrait-stage {
+  position: relative;
+  max-width: 100%;
+  max-height: 100%;
+}
+.portrait-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.portrait-cursor {
+  display: none;
+  pointer-events: none;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  border: 1px solid white;
+  outline: 1px solid #0008;
+  border-radius: 50%;
+}
+.portrait-stage:hover .portrait-cursor {
+  display: block;
+}
+.portrait-studio aside {
+  grid-column: 2;
+  grid-row: 2/4;
+  overflow: auto;
+  padding: 16px 18px;
+  background: #222428;
+}
+.portrait-studio fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.portrait-studio nav button {
+  flex: 1;
+}
+.portrait-studio h3 {
+  font-size: 13px;
+  margin: 20px 0 10px;
+}
+.portrait-tools {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.portrait-studio .preset {
+  width: 100%;
+  margin: 10px 0 0;
+  background: #f1f2f4;
+  color: #212127;
+  font-weight: 650;
+}
+.portrait-studio .preset:hover {
+  background: #ffd1c0;
+}
+.portrait-studio label {
+  display: block;
+  margin: 14px 0;
+  font-size: 12px;
+}
+.portrait-studio output {
+  float: right;
+  font-variant-numeric: tabular-nums;
+  color: #ffc3af;
+}
+.portrait-studio input[type='range'] {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  height: 16px;
+  padding: 0;
+}
+.portrait-studio p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #bdc2cd;
+}
+@media (max-width: 740px) {
+  dialog.portrait-studio[open] {
+    grid-template-columns: 1fr;
+    grid-template-rows: 48px minmax(0, 1fr) 50px 40dvh;
+  }
+  .portrait-studio aside {
+    grid-column: 1;
+    grid-row: 4;
+  }
+  .portrait-studio header strong,
+  .portrait-studio header span {
+    display: none;
+  }
+  .portrait-studio :is(header, footer) {
+    padding: 0 6px;
+  }
+  .portrait-studio button {
+    padding: 0 6px;
+  }
+}
+.portrait-tools.recipe {
+  border-top: 1px solid #45474c;
+  margin-top: 16px;
+  padding-top: 14px;
+}

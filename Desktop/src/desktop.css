@@ -1,0 +1,43 @@
+/* Keep the studio's actual input layout, including when an option list is open. */
+:root { color-scheme: dark; }
+:root[data-theme='light'] { color-scheme: light; }
+:root select:not([multiple]), ::picker(select) { appearance: base-select; }
+select:not([multiple]) {
+  align-items: center;
+  min-width: 0;
+  font: inherit;
+  color: var(--text);
+  background-color: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+select::picker-icon { color: var(--muted); font-size: 10px; }
+::picker(select) {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 4px;
+  margin-block: 4px;
+  max-height: min(380px, 55vh);
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: var(--shade);
+  scrollbar-width: thin;
+}
+select option {
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 13px; line-height: 1.4;
+  color: var(--text);
+}
+select option:checked { color: var(--accent); background: color-mix(in srgb,var(--spot) 11%, transparent); }
+select option:is(:hover,:focus-visible) { background: var(--hover); outline: none; }
+select option:disabled { color: var(--muted); }
+input[type=file]::file-selector-button {
+  font: inherit; color: var(--text); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 5px; padding: 3px 8px;
+  margin-right: 7px; cursor: pointer;
+}
+input[type=file]::file-selector-button:hover { background: var(--hover); }
+input[type=range],input[type=checkbox],input[type=radio] { accent-color: var(--spot); }
+input[type=number]::-webkit-inner-spin-button { appearance: none; }
+:root * { scrollbar-color: color-mix(in srgb,var(--muted) 40%,transparent) transparent; scrollbar-width:thin; }
