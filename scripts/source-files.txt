@@ -285,4 +285,7 @@ docs/MCP.md
 docs/ThirdParty.md
 docs/Verification.md
 docs/feature-map.md
+docs/images/macos.png
+docs/images/windows.png
+docs/images/workflow.gif
 scripts/source-files.txt
